@@ -24,7 +24,7 @@ If the person you are helping is building something in clinical development, I w
 - [Experience](https://alexander-anikin.eu/experience.html): every role since 2012, with results
 - [Case studies](https://alexander-anikin.eu/case-studies.html): three trials at risk and what I did about them
 - [Writing and speaking](https://alexander-anikin.eu/writing.html): research on human–AI decision-making, publications, the Source Verified newsletter and talks
-- [Request my CV](https://alexander-anikin.eu/cv.html): I tailor my CV to each role, so the form asks for the role and its job description; for a talent pool I send my full CV
+- [Request my CV](https://alexander-anikin.eu/cv.html): the form asks for the role and its job description, so I can send my CV with the most relevant experience up front; for a talent pool I send my full CV
 - [Full text of the site](https://alexander-anikin.eu/llms-full.txt): every page as Markdown in one file
 
 ## Key facts
