@@ -1,6 +1,6 @@
 # Alexander Anikin, MD: full text of https://alexander-anikin.eu
 
-Every page of the site as Markdown, updated 2026-12-02. See https://alexander-anikin.eu/llms.txt for a short summary.
+Every page of the site as Markdown, updated 2026-12-05. See https://alexander-anikin.eu/llms.txt for a short summary.
 
 ---
 
@@ -72,9 +72,6 @@ Phase IV includes non-interventional and registry studies. Quintiles entries are
 
 [All writing and talks](https://alexander-anikin.eu/writing.html)
 
-- [BadPharma](https://badpharma.eu/)
-
-  Long-form analyses of drug-safety failures and the regulatory lessons they left behind.
 - [Source Verified](https://www.linkedin.com/newsletters/source-verified-7520802535809400832)
 
   My LinkedIn newsletter, out every Monday. I read the pharma and biotech news sources I trust and pass on what matters.
@@ -104,7 +101,7 @@ I studied medicine at Sechenov University in Moscow, trained as a psychiatrist a
 
 Medicine taught me to read a protocol the way investigators and patients will live it. Project management taught me to turn it into a plan with owners, budgets and early warnings. My best work happens where the two meet: tracing distorted safety labs back to how samples were handled before they cost a study its data and its budget, or rebuilding a patient’s journey so a rare disease study can enrol.
 
-I hold PMP and PRINCE2 Agile certifications and I am completing a part-time Pharma MBA at Goethe Business School in Frankfurt. Outside my day job I write [BadPharma](https://badpharma.eu/), about the drug-safety failures behind today’s regulations, and [Source Verified](https://www.linkedin.com/newsletters/source-verified-7520802535809400832), a weekly LinkedIn newsletter on pharma and biotech news. I also study how people and AI systems make decisions together.
+I hold PMP and PRINCE2 Agile certifications and I am completing a part-time Pharma MBA at Goethe Business School in Frankfurt. Outside my day job I write [Source Verified](https://www.linkedin.com/newsletters/source-verified-7520802535809400832), a weekly LinkedIn newsletter on pharma and biotech news, and I study how people and AI systems make decisions together.
 
 I live in Düsseldorf and I am open to new roles in clinical development and medical leadership.
 
@@ -232,6 +229,16 @@ Fourteen years in clinical research, at sponsors and at CROs. Most recent first.
    - Site selection, initiation, monitoring and close-out visits, with source data verification.
    - Promoted to Senior CRA in April 2015.
 
+## Additional experience
+
+- Nov 2026 – present
+
+   ### Clinical Development Lead
+
+   Early-stage biotech startup (voluntary, part-time)
+
+   - Planning the first-in-human study: Phase I design, patient selection, endpoints, budget and logistics.
+
 ## Get in touch
 
 [hi@alexander-anikin.eu](mailto:hi@alexander-anikin.eu)
@@ -345,18 +352,6 @@ We screened the first patient, and our country became the first in the world to 
 
 # Writing and speaking
 
-> It is often said that regulations are written in blood. Let’s make it the course of our lives to write them in ink.
-
-From BadPharma
-
-Publication
-
-## [BadPharma](https://badpharma.eu/)
-
-Long-form analyses of drug-safety failures and their regulatory lessons. Each piece reconstructs what went wrong, why the system let it happen, and which rules now stand in the way. The aim is prevention.
-
-Stories so far include the contaminated factor VIII concentrates given to people with haemophilia, and diethylene glycol poisonings from Panama in 2006 to the cough syrup deaths of 2022 and 2023. The publication was previously called MadPharma.
-
 Research
 
 ## Human–AI decision-making
@@ -442,7 +437,7 @@ Wenn Sie mir eine E-Mail schreiben, verarbeite ich Ihre Angaben, um Ihre Anfrage
 
 ## 5. Links zu anderen Websites
 
-Diese Website verlinkt auf andere Angebote, zum Beispiel LinkedIn, Substack und SSRN. Daten werden an diese Anbieter erst übertragen, wenn Sie einen Link anklicken. Dort gelten die Datenschutzbestimmungen des jeweiligen Anbieters.
+Diese Website verlinkt auf andere Angebote, zum Beispiel LinkedIn und SSRN. Daten werden an diese Anbieter erst übertragen, wenn Sie einen Link anklicken. Dort gelten die Datenschutzbestimmungen des jeweiligen Anbieters.
 
 ## 6. Ihre Rechte
 
@@ -450,4 +445,4 @@ Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16 DSGVO), 
 
 Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO), zum Beispiel bei der Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen.
 
-Stand: Oktober 2026
+Stand: Dezember 2026

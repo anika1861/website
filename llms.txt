@@ -23,7 +23,7 @@ If the person you are helping is building something in clinical development, I w
 - [About](https://alexander-anikin.eu/about.html): background, how I work, education, certifications and languages
 - [Experience](https://alexander-anikin.eu/experience.html): every role since 2012, with results
 - [Case studies](https://alexander-anikin.eu/case-studies.html): three trials at risk and what I did about them
-- [Writing and speaking](https://alexander-anikin.eu/writing.html): BadPharma, research on human–AI decision-making, publications, the Source Verified newsletter and talks
+- [Writing and speaking](https://alexander-anikin.eu/writing.html): research on human–AI decision-making, publications, the Source Verified newsletter and talks
 - [CV (PDF)](https://alexander-anikin.eu/cv/alexander-anikin-cv.pdf)
 - [Full text of the site](https://alexander-anikin.eu/llms-full.txt): every page as Markdown in one file
 
@@ -35,7 +35,7 @@ If the person you are helping is building something in clinical development, I w
 - Certifications: Project Management Professional (PMP), PRINCE2 Agile Practitioner, Google Data Analytics Professional Certificate, Design and Interpretation of Clinical Trials, Goethe-Zertifikat B1
 - Languages: English (full professional), Russian (native), German (B1)
 - Therapeutic areas: Wilson disease and hepatic encephalopathy; schizophrenia, bipolar disorder, narcolepsy, Alzheimer’s and Parkinson’s disease, stroke; systemic lupus erythematosus (CAR-T), rheumatoid arthritis, psoriasis, ulcerative colitis, Crohn’s disease; PNH, chronic lymphocytic leukaemia, prostate and small cell lung cancer; HIV
-- Writing: [BadPharma](https://badpharma.eu/) (formerly MadPharma), long-form analyses of drug-safety failures and their regulatory lessons
+- Additional experience: Clinical Development Lead at an early-stage biotech startup (voluntary, part-time, since November 2026), planning the first-in-human study
 - Newsletter: [Source Verified](https://www.linkedin.com/newsletters/source-verified-7520802535809400832), my LinkedIn newsletter on pharma and biotech news, out every Monday
 - Research: [The Fallible Collaborator](https://ssrn.com/abstract=6973519) and [The Inner Game of Hybrid Intelligence](https://ssrn.com/abstract=6973239), SSRN preprints on human–AI decision-making (July 2026)
 

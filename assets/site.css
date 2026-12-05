@@ -552,7 +552,9 @@ abbr[title] { text-decoration: none; cursor: help; }
   color: var(--ink-soft);
 }
 .role-body { min-width: 0; }
-.role h2 { font-size: var(--step-2); }
+.role h2,
+.role h3 { font-size: var(--step-2); }
+.additional > h2 { font-size: var(--step-3); margin-bottom: 0.75rem; }
 .role .org { margin-top: 0.15rem; color: var(--ink-soft); }
 .role .ind { margin-top: 0.6rem; font-size: 0.9375rem; }
 .role .ind b { font-weight: 700; }
