@@ -14,7 +14,7 @@ I trained as a psychiatrist and have spent 14 years in clinical research, from m
 
 Based in Düsseldorf and open to new roles.
 
-[Download CV (PDF)](https://alexander-anikin.eu/cv/alexander-anikin-cv.pdf)
+[Request my CV](https://alexander-anikin.eu/cv.html)
 [LinkedIn profile](https://www.linkedin.com/in/alxanikin/)
 
 [hi@alexander-anikin.eu](mailto:hi@alexander-anikin.eu)
@@ -87,6 +87,7 @@ Phase IV includes non-interventional and registry studies. Quintiles entries are
 [hi@alexander-anikin.eu](mailto:hi@alexander-anikin.eu)
 
 - [LinkedIn](https://www.linkedin.com/in/alxanikin/)
+- [Request my CV](https://alexander-anikin.eu/cv.html)
 - [+49 174 494 04 04](tel:+491744940404)
 
 ---
@@ -147,6 +148,7 @@ Languages
 [hi@alexander-anikin.eu](mailto:hi@alexander-anikin.eu)
 
 - [LinkedIn](https://www.linkedin.com/in/alxanikin/)
+- [Request my CV](https://alexander-anikin.eu/cv.html)
 - [+49 174 494 04 04](tel:+491744940404)
 
 ---
@@ -244,6 +246,7 @@ Fourteen years in clinical research, at sponsors and at CROs. Most recent first.
 [hi@alexander-anikin.eu](mailto:hi@alexander-anikin.eu)
 
 - [LinkedIn](https://www.linkedin.com/in/alxanikin/)
+- [Request my CV](https://alexander-anikin.eu/cv.html)
 - [+49 174 494 04 04](tel:+491744940404)
 
 ---
@@ -344,6 +347,7 @@ We screened the first patient, and our country became the first in the world to 
 [hi@alexander-anikin.eu](mailto:hi@alexander-anikin.eu)
 
 - [LinkedIn](https://www.linkedin.com/in/alxanikin/)
+- [Request my CV](https://alexander-anikin.eu/cv.html)
 - [+49 174 494 04 04](tel:+491744940404)
 
 ---
@@ -384,7 +388,18 @@ Frankfurt, 21–22 October 2026. Chair of the forum and speaker on “Market Pre
 [hi@alexander-anikin.eu](mailto:hi@alexander-anikin.eu)
 
 - [LinkedIn](https://www.linkedin.com/in/alxanikin/)
+- [Request my CV](https://alexander-anikin.eu/cv.html)
 - [+49 174 494 04 04](tel:+491744940404)
+
+---
+
+<!-- https://alexander-anikin.eu/cv.html -->
+
+# Request my CV
+
+I tailor my CV to each role. Tell me about yours, and I’ll send you a version written for it.
+
+The form at https://alexander-anikin.eu/cv.html asks for: your name, work email and company; whether you are a hiring company or a recruitment agency; whether the CV is for a specific role or your talent pool; for a specific role, the role title and the job description (a link or the text); and an optional message. Requests reach hi@alexander-anikin.eu, which you can also email directly.
 
 ---
 
@@ -423,7 +438,7 @@ E-Mail: [hi@alexander-anikin.eu](mailto:hi@alexander-anikin.eu)
 
 ## 2. Überblick
 
-Diese Website setzt keine Cookies, verwendet keine Analyse- oder Tracking-Werkzeuge und bindet keine Inhalte von Drittanbietern ein. Schriftarten und Bilder werden von dieser Website selbst ausgeliefert.
+Diese Website setzt keine Cookies, verwendet keine Analyse- oder Tracking-Werkzeuge und bindet keine Inhalte von Drittanbietern ein. Schriftarten und Bilder werden von dieser Website selbst ausgeliefert. Nur wenn Sie das CV-Anfrageformular absenden, werden Daten an einen Dienstleister übermittelt (Ziffer 5).
 
 ## 3. Hosting bei GitHub Pages
 
@@ -435,11 +450,19 @@ Rechtsgrundlage ist mein berechtigtes Interesse an einer sicheren und zuverläss
 
 Wenn Sie mir eine E-Mail schreiben, verarbeite ich Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b DSGVO, sonst lit. f DSGVO). E-Mails an hi@alexander-anikin.eu werden über den Weiterleitungsdienst ImprovMX an mein Postfach bei Google (Gmail) weitergeleitet. Ich lösche Ihre Nachricht, sobald sie nicht mehr erforderlich ist und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.
 
-## 5. Links zu anderen Websites
+## 5. CV-Anfrageformular
+
+Über das Formular „Request my CV“ können Sie meinen Lebenslauf anfordern. Dabei verarbeite ich die Angaben, die Sie eintragen: Name, E-Mail-Adresse, Unternehmen, ob Sie für ein Unternehmen oder eine Personalvermittlung anfragen, gegebenenfalls Stellenbezeichnung und Stellenbeschreibung sowie Ihre Nachricht. Ich nutze sie, um Ihnen einen passenden Lebenslauf zu senden und mich mit Ihnen über eine mögliche Stelle auszutauschen (Art. 6 Abs. 1 lit. b DSGVO, sonst lit. f DSGVO).
+
+Das Formular wird über den Dienst Web3Forms übermittelt, betrieben von Web3Creative, Indien. Web3Forms leitet Ihre Angaben per E-Mail an hi@alexander-anikin.eu weiter (von dort wie unter Ziffer 4 beschrieben an mein Postfach), setzt zur Spam-Abwehr weitere Dienstleister ein und speichert Formulardaten nach eigenen Angaben bis zu drei Jahre. Dabei werden Daten in Länder außerhalb der EU übermittelt, zum Beispiel nach Indien und in die USA. Grundlage dafür sind die Standardvertragsklauseln der EU-Kommission, die Teil der [Auftragsverarbeitungsvereinbarung von Web3Forms](https://web3forms.com/dpa) sind.
+
+Die Angaben im Formular sind freiwillig. Sie können mir stattdessen auch direkt eine E-Mail schreiben.
+
+## 6. Links zu anderen Websites
 
 Diese Website verlinkt auf andere Angebote, zum Beispiel LinkedIn und SSRN. Daten werden an diese Anbieter erst übertragen, wenn Sie einen Link anklicken. Dort gelten die Datenschutzbestimmungen des jeweiligen Anbieters.
 
-## 6. Ihre Rechte
+## 7. Ihre Rechte
 
 Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16 DSGVO), Löschung (Art. 17 DSGVO), Einschränkung der Verarbeitung (Art. 18 DSGVO) und Datenübertragbarkeit (Art. 20 DSGVO). Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO können Sie widersprechen (Art. 21 DSGVO).
 

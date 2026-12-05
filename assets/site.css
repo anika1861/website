@@ -646,6 +646,54 @@ abbr[title] { text-decoration: none; cursor: help; }
 .legal h2 { font-size: var(--step-1); margin-top: 1.6rem; }
 .legal address { font-style: normal; }
 
+/* CV request form */
+
+.cv-request { max-width: 40rem; padding-bottom: var(--space-section); }
+.cv-form { display: grid; gap: 1.5rem; }
+.cv-form[hidden] { display: none; }
+.field { display: grid; gap: 0.45rem; min-width: 0; }
+fieldset.field { border: 0; margin: 0; padding: 0; }
+.field > label,
+.field legend { padding: 0; font-weight: 600; font-size: 0.9375rem; }
+.hint { margin-left: 0.4rem; font-weight: 400; color: var(--ink-soft); }
+.field input[type="text"],
+.field input[type="email"],
+.field textarea {
+  width: 100%;
+  font: inherit;
+  color: var(--ink);
+  background: transparent;
+  padding: 0.7rem 0.8rem;
+  border: 1.5px solid var(--rule);
+  border-radius: 3px;
+}
+.field textarea { resize: vertical; min-height: 6.5rem; }
+.field input:hover,
+.field textarea:hover { border-color: var(--ink-soft); }
+.field input:focus,
+.field textarea:focus { border-color: var(--ink); }
+.choices { display: flex; flex-wrap: wrap; gap: 0.35rem 1.75rem; margin-top: 0.1rem; }
+.choice { display: inline-flex; align-items: center; gap: 0.55rem; cursor: pointer; }
+.choice input { width: 1.1rem; height: 1.1rem; margin: 0; accent-color: var(--ink); }
+.role-fields { display: grid; gap: 1.5rem; }
+.role-fields[hidden] { display: none; }
+.form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; }
+.form-actions .btn { cursor: pointer; }
+.form-actions .btn:disabled { opacity: 0.6; cursor: progress; }
+.form-status { color: var(--ink-soft); }
+.form-note { font-size: 0.875rem; color: var(--ink-soft); }
+.botcheck { display: none; }
+.form-done { display: none; gap: 0.6rem; padding: 1.5rem 0 1.5rem 1.25rem; border-left: 3px solid var(--amber); }
+.form-done:target,
+.form-done.is-shown { display: grid; }
+.form-done:target ~ .cv-form { display: none; }
+.form-done h2 { font-size: var(--step-3); }
+.form-done:focus { outline: none; }
+
+@media (pointer: coarse) {
+  .choice { min-height: 44px; }
+}
+
 /* 404 */
 
 .notfound { padding-block: var(--space-section); display: grid; gap: 1rem; max-width: var(--measure); }

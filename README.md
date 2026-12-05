@@ -33,7 +33,7 @@ When a page changes, update `llms.txt`, `llms-full.txt` and the `lastmod` dates 
 - `assets/portrait.jpg`: portrait on the About page
 - `assets/og-image.png`: preview image for links shared on LinkedIn and elsewhere
 - `assets/favicon.svg`, `assets/apple-touch-icon.png`, `favicon.ico`: browser and phone icons
-- `cv/alexander-anikin-cv.pdf`: the downloadable CV
+- `cv.html`: the CV request form; submissions go to hi@alexander-anikin.eu through Web3Forms (the access key is in the page)
 
 ## Editing
 
